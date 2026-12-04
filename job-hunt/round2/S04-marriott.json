@@ -59,7 +59,7 @@
  {
   "title": "Barista",
   "employer": "Marriott International hotel, Dubai (possibly W Dubai - Mina Seyahi; not confirmed)",
-  "location": "Dubai",
+  "location": "UAE (Dubai or Abu Dhabi)",
   "category": "barista",
   "source": "Marriott careers site (careers.marriott.com)",
   "url": "https://careers.marriott.com/barista/job/AAA488E6B8FDBB464AB7FB04EE4B3751",
@@ -69,7 +69,7 @@
   "apply_method": "online form (employer careers site)",
   "fit": "High",
   "fit_reason": "Barista role returned for a Dubai-filtered Marriott search",
-  "requirements": "Hotel and location not confirmed from snippet - check on page. Seen only in search results (page could not be opened from this session) [Round 2, 2026-12-04: careers.marriott.com could not be opened - WebFetch DNS ENOTFOUND (host not reachable from this session despite being listed in the allowlist); status not re-checked.]",
+  "requirements": "Hotel and location not confirmed from snippet - check on page. Seen only in search results (page could not be opened from this session) [Round 2, 2026-12-04: careers.marriott.com could not be opened - WebFetch DNS ENOTFOUND (host not reachable from this session despite being listed in the allowlist); status not re-checked.] Round-2 search returned this URL alongside St. Regis Saadiyat, JW Marriott Marquis Dubai and Sheraton Mall of the Emirates barista results - property still unconfirmed.",
   "red_flags": "",
   "verified": false,
   "status": "unknown",
